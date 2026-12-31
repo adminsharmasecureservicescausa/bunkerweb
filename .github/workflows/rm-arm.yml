@@ -1,19 +1,6 @@
 name: Create ARM node (REUSABLE)
 
-on:
-  workflow_call:
-    secrets:
-      SCW_ACCESS_KEY:
-        required: true
-      SCW_SECRET_KEY:
-        required: true
-      SCW_DEFAULT_PROJECT_ID:
-        required: true
-      SCW_DEFAULT_ORGANIZATION_ID:
-        required: true
-      ARM_ID:
-        required: true
-
+on: workflow_dispatch
 jobs:
   rm:
     if: ${{ always() }}
