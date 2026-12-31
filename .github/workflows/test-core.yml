@@ -1,19 +1,6 @@
 name: Core test (REUSABLE)
 
-on:
-  workflow_call:
-    inputs:
-      TEST:
-        required: true
-        type: string
-      RELEASE:
-        required: true
-        type: string
-    secrets:
-      PRIVATE_REGISTRY:
-        required: true
-      PRIVATE_REGISTRY_TOKEN:
-        required: true
+on: workflow_dispatch
 jobs:
   test:
     runs-on: ubuntu-latest
