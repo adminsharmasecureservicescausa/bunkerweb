@@ -1,40 +1,6 @@
 name: Build Linux package (REUSABLE)
 
-on:
-  workflow_call:
-    inputs:
-      RELEASE:
-        required: true
-        type: string
-      LINUX:
-        required: true
-        type: string
-      PACKAGE:
-        required: true
-        type: string
-      PLATFORMS:
-        required: true
-        type: string
-      TEST:
-        required: false
-        type: boolean
-        default: false
-    secrets:
-      DOCKER_USERNAME:
-        required: true
-      DOCKER_TOKEN:
-        required: true
-      PRIVATE_REGISTRY:
-        required: true
-      PRIVATE_REGISTRY_TOKEN:
-        required: true
-      ARM_SSH_KEY:
-        required: false
-      ARM_SSH_IP:
-        required: false
-      ARM_SSH_CONFIG:
-        required: false
-
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
