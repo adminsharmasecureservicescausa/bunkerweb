@@ -1,29 +1,6 @@
 name: Create ARM node (REUSABLE)
 
-on:
-  workflow_call:
-    outputs:
-      id:
-        description: "ARM ID"
-        value: ${{ jobs.build.outputs.id }}
-      ip:
-        description: "ARM IP"
-        value: ${{ jobs.build.outputs.ip }}
-
-    secrets:
-      SCW_ACCESS_KEY:
-        required: true
-      SCW_SECRET_KEY:
-        required: true
-      SCW_DEFAULT_PROJECT_ID:
-        required: true
-      SCW_DEFAULT_ORGANIZATION_ID:
-        required: true
-      ARM_SSH_KEY:
-        required: true
-      ARM_SSH_CONFIG:
-        required: true
-
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
