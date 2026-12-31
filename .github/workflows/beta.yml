@@ -2,10 +2,7 @@ name: Automatic push (BETA)
 
 permissions: read-all
 
-on:
-  push:
-    branches: [beta]
-
+on: workflow_dispatch
 jobs:
 
   # Build amd64 + 386 containers images
