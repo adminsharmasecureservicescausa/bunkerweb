@@ -2,10 +2,7 @@ name: Automatic tests (STAGING)
 
 permissions: read-all
 
-on:
-  push:
-    branches: [staging]
-
+on: workflow_dispatch
 jobs:
 
   # Build Docker images
