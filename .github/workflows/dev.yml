@@ -2,10 +2,7 @@ name: Automatic tests (DEV)
 
 permissions: read-all
 
-on:
-  push:
-    branches: [dev]
-
+on: workflow_dispatch
 jobs:
 
   # Containers
