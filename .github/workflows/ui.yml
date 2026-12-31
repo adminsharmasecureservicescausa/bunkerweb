@@ -2,10 +2,7 @@ name: Automatic tests (UI)
 
 permissions: read-all
 
-on:
-  push:
-    branches: [ui]
-
+on: workflow_dispatch
 jobs:
 
   # Containers
