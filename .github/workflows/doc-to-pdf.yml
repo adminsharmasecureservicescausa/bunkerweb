@@ -1,12 +1,6 @@
 name: Generate documentation PDF (REUSABLE)
 
-on:
-  workflow_call:
-    inputs:
-      VERSION:
-        required: true
-        type: string
-
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
