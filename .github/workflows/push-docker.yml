@@ -1,29 +1,6 @@
 name: Push image (REUSABLE)
 
-on:
-  workflow_call:
-    inputs:
-      IMAGE:
-        required: true
-        type: string
-      CACHE_FROM:
-        required: true
-        type: string
-      DOCKERFILE:
-        required: true
-        type: string
-    secrets:
-      DOCKER_USERNAME:
-        required: true
-      DOCKER_TOKEN:
-        required: true
-      ARM_SSH_KEY:
-        required: true
-      ARM_SSH_CONFIG:
-        required: true
-      ARM_SSH_IP:
-        required: true
-
+on: workflow_dispatch
 jobs:
   push:
     runs-on: ubuntu-latest
