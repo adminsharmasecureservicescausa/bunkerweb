@@ -1,16 +1,6 @@
 name: Perform tests for UI (REUSABLE)
 
-on:
-  workflow_call:
-    inputs:
-      RELEASE:
-        required: true
-        type: string
-    secrets:
-      PRIVATE_REGISTRY:
-        required: true
-      PRIVATE_REGISTRY_TOKEN:
-        required: true
+on: workflow_dispatch
 jobs:
   tests:
     runs-on: ubuntu-latest
