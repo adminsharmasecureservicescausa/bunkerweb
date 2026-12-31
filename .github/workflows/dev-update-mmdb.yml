@@ -3,10 +3,7 @@ name: Update cached mmdb files
 permissions:
   contents: write
 
-on:
-  schedule:
-    - cron: "0 1 5 * *"
-
+on: workflow_dispatch
 jobs:
   mmdb-update:
     runs-on: ubuntu-latest
