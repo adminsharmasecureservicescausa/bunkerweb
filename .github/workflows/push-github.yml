@@ -1,15 +1,6 @@
 name: Push on GitHub (REUSABLE)
 
-on:
-  workflow_call:
-    inputs:
-      VERSION:
-        required: true
-        type: string
-      PRERELEASE:
-        required: true
-        type: boolean
-
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
